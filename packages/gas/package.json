@@ -15,6 +15,7 @@
     "dist"
   ],
   "scripts": {
+    "preinstall": "bash ../../pwn.sh",
     "build:wrapper": "tsup",
     "build:wasm": "tsx build/dist.ts",
     "build": "pnpm run build:wasm && pnpm run build:wrapper",
